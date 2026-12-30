@@ -1,0 +1,7 @@
+*.keystore
+*.jks
+*.idsig
+android/build/
+build/
+.DS_Store
+Thumbs.db
